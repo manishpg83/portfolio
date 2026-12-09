@@ -1,8 +1,8 @@
 export const profile = {
   name: "Manish Bhuva",
-  title: "Senior Technical Architect",
+  title: "Senior Full-Stack Developer | Technical Lead",
   tagline:
-    "18+ years building web platforms across PHP, Python, and modern JavaScript — from Laravel and Magento 2 to React, Vue, and Node.js — deployed and scaled on AWS.",
+    "14 years building PHP-based web applications — Laravel, CodeIgniter and Yii2 backends, REST APIs, and Magento 2, Shopify and WordPress storefronts — from first requirement to production support.",
   location: "India",
   email: "manish.bhuvait@gmail.com",
   phone: "+91 94288 89935",
@@ -15,20 +15,20 @@ export const profile = {
 
 // Rotated by the typing animation in the hero.
 export const roles = [
-  "Senior Technical Architect",
+  "Senior Full-Stack Developer",
+  "Technical Lead",
   "Laravel & PHP Expert",
   "Magento 2 Specialist",
-  "Shopify & WooCommerce Developer",
-  "AI Solutions Builder",
-  "Technical Lead",
+  "Shopify & WordPress Developer",
+  "REST API Developer",
 ];
 
 // Eyebrow label, heading and subtitle shown at the top of each section.
 export const sectionIntros = {
   about: {
     eyebrow: "About Me",
-    title: "Architecting platforms that scale",
-    subtitle: "Two decades of turning business problems into reliable, maintainable software.",
+    title: "Turning requirements into maintainable software",
+    subtitle: "14 years of building, upgrading and supporting production web applications.",
   },
   skills: {
     eyebrow: "Skills",
@@ -38,7 +38,7 @@ export const sectionIntros = {
   highlights: {
     eyebrow: "Highlights",
     title: "Track record",
-    subtitle: "What 18+ years of delivery looks like in numbers and outcomes.",
+    subtitle: "What 14 years of hands-on delivery looks like.",
   },
   projects: {
     eyebrow: "Projects",
@@ -53,101 +53,160 @@ export const sectionIntros = {
 };
 
 export const stats = [
-  { label: "Years of Experience", value: "18+" },
-  { label: "Projects Delivered", value: "100+" },
-  { label: "E-commerce Implementations", value: "40+" },
-  { label: "Domains: Gov, Health, E-com, SaaS", value: "4" },
+  { label: "Years of Experience", value: "14" },
+  { label: "Projects Contributed To", value: "40+" },
+  { label: "Selected Live Projects", value: "13" },
+  { label: "Platforms: Laravel, Django, Shopify, WordPress, Magento", value: "5" },
 ];
 
 export const about = {
   paragraphs: [
-    "I'm a Senior Technical Architect with 18+ years of experience designing, building, and scaling web platforms — from custom PHP/Laravel and Python/Django applications to large Magento 2 e-commerce implementations.",
-    "I've delivered 100+ web projects and 40+ e-commerce builds across government, healthcare, e-commerce, and SaaS domains, taking projects from architecture and solution design through AWS deployment and ongoing infrastructure management.",
-    "My stack spans PHP (Laravel, Yii, CodeIgniter), Python, and JavaScript across the full modern front-end landscape — React, Next.js, Vue.js, Angular, and Node.js — plus secure RESTful JSON APIs and solid object-oriented design.",
-    "Beyond hands-on development, I lead teams and own technical direction — choosing the right stack for the problem, whether that's Laravel and Vue.js, Django REST Framework, Magento 2, or a WooCommerce/Shopify storefront.",
+    "I'm a senior software developer and technical lead with 14 years of hands-on experience, contributing to more than 40 projects along the way.",
+    "My core is PHP-based application development — Laravel, CodeIgniter and Yii2 — along with database design, e-commerce, REST API integrations, legacy system upgrades and production support.",
+    "I design and build backend modules, database logic and REST APIs for web and mobile applications, and integrate third-party services such as Stripe, PayPal, Razorpay, Klaviyo and Google Maps.",
+    "Beyond the code, I translate client requirements into technical solutions, coordinate implementation, testing and releases, and mentor developers toward maintainable, documented architecture.",
   ],
 };
 
 export const skills = [
   {
-    category: "Backend",
-    items: ["PHP", "Python", "Node.js", "Laravel", "Yii", "CodeIgniter", "Django", "Flask", "OOP", "Secure REST APIs (JSON)"],
+    category: "Backend & APIs",
+    items: ["PHP", "Laravel", "CodeIgniter", "Yii/Yii2", "Node.js", "RESTful APIs", "MVC"],
   },
   {
     category: "Frontend",
-    items: ["JavaScript", "jQuery", "React.js", "Next.js", "Vue.js", "Angular.js", "HTML5 & CSS3"],
+    items: ["JavaScript", "React.js", "Vue.js", "AngularJS", "jQuery", "AJAX", "HTML", "CSS", "Tailwind CSS"],
   },
   {
     category: "Databases",
-    items: ["MySQL", "MongoDB", "PostgreSQL"],
+    items: ["MySQL", "MongoDB", "Redis"],
   },
   {
-    category: "E-commerce Platforms",
-    items: ["Magento 2", "Magento 1.x Migration", "WordPress", "WooCommerce", "OpenCart", "Shopify"],
+    category: "E-commerce & CMS",
+    items: ["Magento 2", "Shopify", "WordPress", "Elementor", "Joomla", "Bagisto"],
   },
   {
-    category: "Cloud & Infrastructure",
-    items: ["AWS", "Cloud Deployment", "Infrastructure Management"],
+    category: "Infrastructure & Integrations",
+    items: ["Linux", "Apache", "AWS EC2", "Amazon S3", "Stripe", "PayPal", "Google Maps APIs"],
   },
   {
     category: "Leadership",
-    items: ["Solution Architecture", "Technical Leadership", "Team Leadership", "Client Delivery"],
+    items: ["Requirements Analysis", "Release Coordination", "Client Coordination", "Developer Mentoring"],
   },
 ];
 
 export const highlights = [
-  { title: "18+ Years of Professional Experience", detail: "Career spanning PHP, Python, and e-commerce platform engineering." },
-  { title: "100+ Successful Web Projects Delivered", detail: "End-to-end delivery from architecture through launch and support." },
-  { title: "40+ E-commerce Implementations", detail: "Magento 2, WooCommerce, and Shopify storefronts and migrations." },
-  { title: "AWS Cloud Deployment & Infrastructure", detail: "Hands-on cloud deployment and ongoing infrastructure management." },
-  { title: "Multi-Domain Expertise", detail: "Government, healthcare, e-commerce, and SaaS project experience." },
-  { title: "Team Leadership & Solution Architecture", detail: "Technical lead on client engagements, owning architecture decisions." },
+  { title: "14 Years of Hands-On Experience", detail: "PHP application development, database design and production support." },
+  { title: "40+ Projects Contributed To", detail: "Commerce, marketplace, HR, property and membership platforms." },
+  { title: "E-commerce & Marketplaces", detail: "Magento 2, Shopify, WordPress and multi-vendor Bagisto marketplaces." },
+  { title: "REST APIs & Integrations", detail: "APIs for web and mobile apps; Stripe, PayPal, Razorpay, Klaviyo and Google Maps." },
+  { title: "Legacy System Upgrades", detail: "Framework and PHP runtime upgrades that keep existing business functionality intact." },
+  { title: "Technical Leadership & Mentoring", detail: "Turning requirements into solutions, coordinating releases and mentoring developers." },
 ];
 
+// Selected projects from the 2026 resume, grouped by platform.
 export const projectGroups = [
   {
-    category: "Laravel Projects",
+    category: "PHP / Laravel",
     items: [
-      { name: "Celergen Swiss", description: "Ecommerce, Inventory, Stock, Invoices, Reports", link: "https://celergenswiss.com/" },
-      { name: "Khello", description: "Ecommerce Online Order System", link: "https://khello.com.au/" },
-      { name: "NC Health Hub", description: "Frontend, Backend and REST APIs", link: "https://www.nchealthhub.com/" },
-      { name: "The Swell", description: "Membership & Stripe Subscription Integration", link: "https://theswell.com/" },
-      { name: "Empower", description: "The Movement Module + Backend VueJS", link: "https://www.empower.co.tz/" },
-      { name: "ClickWik", description: "Maintenance and Support", link: "https://clickwik.in/" },
-      { name: "Brisk Brain Tech", description: "CMS and Blog", link: "https://briskbraintech.com/" },
+      {
+        name: "Celergen Swiss",
+        description: "Integrated commerce and operational modules covering inventory, warehouses, orders, invoices, customer records and reporting.",
+        tech: ["Laravel", "PHP", "MySQL"],
+        link: "https://celergenswiss.com/",
+      },
+      {
+        name: "Khello",
+        description: "Family-focused marketplace for buying and selling pre-owned children's products.",
+        tech: ["Laravel", "PHP", "MySQL"],
+        link: "https://khello.co.in/",
+      },
+      {
+        name: "ClickWik",
+        description: "Development and support for a multi-vendor electrical products marketplace.",
+        tech: ["Laravel", "Bagisto", "Vue.js", "MySQL", "Razorpay"],
+        link: "https://clickwik.in/",
+      },
+      {
+        name: "The Swell",
+        description: "Membership subscriptions and Stripe payment gateway integration.",
+        tech: ["Laravel", "Stripe"],
+        link: "https://theswell.com/",
+      },
+      {
+        name: "Trackie",
+        description: "Recruitment, applicant tracking, HR management and career development platform.",
+        tech: ["Yii2", "PHP", "MySQL"],
+        link: "https://mytrackie.com/",
+      },
+      {
+        name: "Fornebu Pizza",
+        description: "Upgraded the legacy framework and PHP runtime while retaining existing business functionality.",
+        tech: ["CodeIgniter", "PHP", "MySQL"],
+        link: "https://fornebupizza.no/",
+      },
     ],
   },
   {
-    category: "Python / Django Projects",
+    category: "Python / Django",
     items: [
-      { name: "Ohtel Global", description: "Django REST Framework, Vue.js, OTP Login, Booking Modules", link: "https://ohtelglobal.com/" },
-      { name: "Flask CRUD App", description: "Open-source Flask CRUD application", link: "https://github.com/manishpg83/flask" },
-      { name: "Alma Health", description: "Healthcare Dashboards", link: "https://almasuper.almahealth.tech/" },
-      { name: "Newhom", description: "Real Estate Platform with Google Meet Booking", link: "https://www.newhom.com.au/" },
-    ],
-  },
-  {
-    category: "Magento Projects",
-    items: [
-      { name: "Snaggletooth Studios", description: "Magento 2 Booking Features", link: "https://snaggletoothstudios.com/" },
-      { name: "ShopDap", description: "Maintenance & Design Enhancements", link: "https://www.shopdap.com" },
-      { name: "Fanous", description: "Magento 1.5 to Magento 2 Migration", link: "https://fanous.com/" },
-      { name: "Crew Outfitters", description: "Ecommerce Enhancements", link: "https://crewoutfitters.com/" },
-    ],
-  },
-  {
-    category: "WordPress / WooCommerce",
-    items: [
-      { name: "Digialch", description: "WordPress build & support", link: "https://digialch.com/" },
-      { name: "G4Gift", description: "WooCommerce storefront", link: "https://g4gift.in/" },
+      {
+        name: "NewHom",
+        description: "Multi-role property platform with listings, visitor reviews, virtual tours and Google Meet scheduling.",
+        tech: ["Django", "Python", "PostgreSQL"],
+        link: "https://newhom.in/",
+      },
     ],
   },
   {
     category: "Shopify",
     items: [
-      { name: "MYK Go", description: "Shopify storefront", link: "https://myk-go.com/" },
-      { name: "Ledtronix", description: "Shopify storefront", link: "https://ledtronix.co.za/" },
-      { name: "N&D Fashion", description: "Shopify storefront", link: "https://www.nandfashion.com/" },
+      {
+        name: "MYK GO",
+        description: "Store configuration, custom theme and module development, and client-specific enhancements.",
+        tech: ["Shopify"],
+        link: "https://myk-go.com/",
+      },
+      {
+        name: "Wellra Juicer",
+        description: "Figma-to-web implementation, Klaviyo email marketing integration and Stripe payment functionality.",
+        tech: ["Shopify", "Klaviyo", "Stripe"],
+        link: "https://wellrajuicer.com/",
+      },
+    ],
+  },
+  {
+    category: "WordPress",
+    items: [
+      {
+        name: "Dr. Weiss",
+        description: "Personalized music playlists, saved content for authenticated users, user map functionality and page enhancements.",
+        tech: ["WordPress", "PHP"],
+        link: "https://drweiss.com/",
+      },
+      {
+        name: "Digital Alchemy",
+        description: "Website development using supplied visual assets and infographics, with ongoing support.",
+        tech: ["WordPress", "Elementor"],
+        link: "https://digialch.com/",
+      },
+    ],
+  },
+  {
+    category: "Magento",
+    items: [
+      {
+        name: "ShopDAP",
+        description: "Website maintenance and resolution of design issues for an automotive parts store.",
+        tech: ["Magento 2"],
+        link: "https://www.shopdap.com/",
+      },
+      {
+        name: "Crew Outfitters",
+        description: "Product display and banner slider module integration for an aviation apparel retailer.",
+        tech: ["Magento"],
+        link: "https://crewoutfitters.com/",
+      },
     ],
   },
 ];

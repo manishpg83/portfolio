@@ -25,6 +25,11 @@ export default function Projects() {
                     <ArrowUpRightIcon className="project-mini-card__icon" width="16" height="16" />
                   </span>
                   <span className="project-mini-card__desc">{item.description}</span>
+                  <ul className="project-mini-card__tech" aria-label="Tech stack">
+                    {item.tech.map(t => (
+                      <li key={t}>{t}</li>
+                    ))}
+                  </ul>
                 </a>
               ))}
             </div>
