@@ -55,7 +55,7 @@ export const sectionIntros = {
 export const stats = [
   { label: "Years of Experience", value: "14" },
   { label: "Projects Contributed To", value: "40+" },
-  { label: "Selected Live Projects", value: "13" },
+  { label: "Selected Live Projects", value: "14" },
   { label: "Platforms: Laravel, Django, Shopify, WordPress, Magento", value: "5" },
 ];
 
@@ -65,29 +65,34 @@ export const about = {
     "My core is PHP-based application development — Laravel, CodeIgniter and Yii2 — along with database design, e-commerce, REST API integrations, legacy system upgrades and production support.",
     "I design and build backend modules, database logic and REST APIs for web and mobile applications, and integrate third-party services such as Stripe, PayPal, Razorpay, Klaviyo and Google Maps.",
     "Beyond the code, I translate client requirements into technical solutions, coordinate implementation, testing and releases, and mentor developers toward maintainable, documented architecture.",
+    "I hold a Master of Computer Applications (MCA) from Saurashtra University (2004–2007).",
   ],
 };
 
 export const skills = [
   {
     category: "Backend & APIs",
-    items: ["PHP", "Laravel", "CodeIgniter", "Yii/Yii2", "Node.js", "RESTful APIs", "MVC"],
+    items: ["PHP", "Laravel", "CodeIgniter", "Yii/Yii2", "Node.js", "Python/Django", "RESTful APIs", "MVC"],
   },
   {
     category: "Frontend",
-    items: ["JavaScript", "React.js", "Vue.js", "AngularJS", "jQuery", "AJAX", "HTML", "CSS", "Tailwind CSS"],
-  },
-  {
-    category: "Databases",
-    items: ["MySQL", "MongoDB", "Redis"],
+    items: ["JavaScript", "React.js", "Vue.js", "AngularJS", "Tailwind CSS", "Bootstrap", "HTML", "CSS"],
   },
   {
     category: "E-commerce & CMS",
-    items: ["Magento 2", "Shopify", "WordPress", "Elementor", "Joomla", "Bagisto"],
+    items: ["Magento 2", "Shopify", "WordPress", "Elementor", "Bagisto", "Joomla"],
   },
   {
-    category: "Infrastructure & Integrations",
-    items: ["Linux", "Apache", "AWS EC2", "Amazon S3", "Stripe", "PayPal", "Google Maps APIs"],
+    category: "Databases",
+    items: ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
+  },
+  {
+    category: "Cloud & Integrations",
+    items: ["AWS (EC2, S3, RDS, Route 53)", "Linux", "Apache", "Stripe", "PayPal", "Razorpay", "Klaviyo", "Google Maps & Meet APIs"],
+  },
+  {
+    category: "Tools & Practices",
+    items: ["Git", "Docker", "CI/CD", "Code Review", "Technical Documentation", "Agile Delivery"],
   },
   {
     category: "Leadership",
@@ -120,6 +125,12 @@ export const projectGroups = [
         description: "Family-focused marketplace for buying and selling pre-owned children's products.",
         tech: ["Laravel", "Livewire", "Bootstrap", "jQuery", "PHP", "MySQL"],
         link: "https://khello.co.in/",
+      },
+      {
+        name: "NC Health Hub",
+        description: "Online doctor consultations, appointment booking and home lab tests.",
+        tech: ["Laravel", "Node.js", "Android"],
+        link: "https://www.nchealthhub.com/",
       },
       {
         name: "Fornebu Pizza",
@@ -213,8 +224,8 @@ export const projectGroups = [
       },
       {
         name: "Swiss Caviar Lieri",
-        description: "Brand website with online ordering for a Swiss caviar cellular-therapy supplement.",
-        tech: ["Laravel", "Livewire", "Bootstrap", "jQuery"],
+        description: "Migrated a custom PHP website to a modern Laravel and Livewire e-commerce platform, with a full redesign and an end-to-end order processing system built for performance, scalability and a better user experience.",
+        tech: ["Laravel", "Livewire", "PHP", "MySQL", "Bootstrap", "jQuery"],
         link: "https://swisscaviarlieri.com/",
       },
     ],
