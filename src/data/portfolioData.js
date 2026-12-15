@@ -55,7 +55,7 @@ export const sectionIntros = {
 export const stats = [
   { label: "Years of Experience", value: "14" },
   { label: "Projects Contributed To", value: "40+" },
-  { label: "Selected Live Projects", value: "13" },
+  { label: "Selected Live Projects", value: "12" },
   { label: "Platforms: Laravel, Django, Shopify, WordPress, Magento", value: "5" },
 ];
 
@@ -122,24 +122,6 @@ export const projectGroups = [
         link: "https://khello.co.in/",
       },
       {
-        name: "ClickWik",
-        description: "Development and support for a multi-vendor electrical products marketplace.",
-        tech: ["Laravel", "Bagisto", "Vue.js", "MySQL", "Razorpay"],
-        link: "https://clickwik.in/",
-      },
-      {
-        name: "The Swell",
-        description: "Membership subscriptions and Stripe payment gateway integration.",
-        tech: ["Laravel", "Stripe"],
-        link: "https://theswell.com/",
-      },
-      {
-        name: "Trackie",
-        description: "Recruitment, applicant tracking, HR management and career development platform.",
-        tech: ["Yii2", "PHP", "MySQL"],
-        link: "https://mytrackie.com/",
-      },
-      {
         name: "Fornebu Pizza",
         description: "Upgraded the legacy framework and PHP runtime while retaining existing business functionality.",
         tech: ["CodeIgniter", "PHP", "MySQL"],
@@ -159,6 +141,17 @@ export const projectGroups = [
     ],
   },
   {
+    category: "Node.js / JavaScript",
+    items: [
+      {
+        name: "iRemember",
+        description: "Web app and APIs for a medication-reminder product (talking pill cap and companion app) used by patients, families and doctors.",
+        tech: ["Node.js", "AngularJS", "REST APIs"],
+        link: "https://getiremember.com/",
+      },
+    ],
+  },
+  {
     category: "Shopify",
     items: [
       {
@@ -168,10 +161,10 @@ export const projectGroups = [
         link: "https://myk-go.com/",
       },
       {
-        name: "Wellra Juicer",
-        description: "Figma-to-web implementation, Klaviyo email marketing integration and Stripe payment functionality.",
-        tech: ["Shopify", "Klaviyo", "Stripe"],
-        link: "https://wellrajuicer.com/",
+        name: "Ledtronix",
+        description: "Shopify storefront.",
+        tech: ["Shopify"],
+        link: "https://ledtronix.co.za/",
       },
     ],
   },
@@ -206,6 +199,17 @@ export const projectGroups = [
         description: "Product display and banner slider module integration for an aviation apparel retailer.",
         tech: ["Magento"],
         link: "https://crewoutfitters.com/",
+      },
+    ],
+  },
+  {
+    category: "Web Design",
+    items: [
+      {
+        name: "Wellra Juicer",
+        description: "Figma-to-web implementation, Klaviyo email marketing integration and Stripe payment functionality.",
+        tech: ["Shopify", "Klaviyo", "Stripe"],
+        link: "https://wellrajuicer.com/",
       },
     ],
   },
