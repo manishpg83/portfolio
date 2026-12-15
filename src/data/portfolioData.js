@@ -112,13 +112,13 @@ export const projectGroups = [
       {
         name: "Celergen Swiss",
         description: "Integrated commerce and operational modules covering inventory, warehouses, orders, invoices, customer records and reporting.",
-        tech: ["Laravel", "PHP", "MySQL"],
+        tech: ["Laravel","Livewire", "Bootstrap", "jQuery", "PHP", "MySQL"],
         link: "https://celergenswiss.com/",
       },
       {
         name: "Khello",
         description: "Family-focused marketplace for buying and selling pre-owned children's products.",
-        tech: ["Laravel", "PHP", "MySQL"],
+        tech: ["Laravel", "Livewire", "Bootstrap", "jQuery", "PHP", "MySQL"],
         link: "https://khello.co.in/",
       },
       {
@@ -146,7 +146,7 @@ export const projectGroups = [
       {
         name: "iRemember",
         description: "Web app and APIs for a medication-reminder product (talking pill cap and companion app) used by patients, families and doctors.",
-        tech: ["Node.js", "AngularJS", "REST APIs"],
+        tech: ["Node.js", "AngularJS", "REST APIs", "MongoDB", "HTML", "CSS", "JavaScript"],
         link: "https://getiremember.com/",
       },
     ],
@@ -157,13 +157,13 @@ export const projectGroups = [
       {
         name: "MYK GO",
         description: "Store configuration, custom theme and module development, and client-specific enhancements.",
-        tech: ["Shopify"],
+        tech: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS"],
         link: "https://myk-go.com/",
       },
       {
         name: "Ledtronix",
         description: "Shopify storefront for a retailer known for professional service from purchase to delivery, with low-cost shipping on every order.",
-        tech: ["Shopify"],
+        tech: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS"],
         link: "https://ledtronix.co.za/",
       },
     ],
@@ -174,13 +174,13 @@ export const projectGroups = [
       {
         name: "Dr. Weiss",
         description: "Personalized music playlists, saved content for authenticated users, user map functionality and page enhancements.",
-        tech: ["WordPress", "PHP"],
+        tech: ["WordPress", "PHP", "JavaScript", "HTML", "CSS","Plugins"],
         link: "https://drweiss.com/",
       },
       {
         name: "Digital Alchemy",
         description: "Website development using supplied visual assets and infographics, with ongoing support.",
-        tech: ["WordPress", "Elementor"],
+        tech: ["WordPress", "Elementor", "PHP", "JavaScript", "HTML", "CSS"],
         link: "https://digialch.com/",
       },
     ],
@@ -197,7 +197,7 @@ export const projectGroups = [
       {
         name: "Crew Outfitters",
         description: "Product display and banner slider module integration for an aviation apparel retailer.",
-        tech: ["Magento"],
+        tech: ["Magento", "PHP", "JavaScript", "HTML", "CSS"],
         link: "https://crewoutfitters.com/",
       },
     ],
@@ -207,8 +207,8 @@ export const projectGroups = [
     items: [
       {
         name: "Wellra Juicer",
-        description: "Figma-to-web implementation, Klaviyo email marketing integration and Stripe payment functionality.",
-        tech: ["Shopify", "Klaviyo", "Stripe"],
+        description: "Design Figma-to-web implementation, Klaviyo email marketing integration and Stripe payment functionality.",
+        tech: ["Figma", "Klaviyo", "Stripe", "HTML", "CSS", "JavaScript", "PHP"],
         link: "https://wellrajuicer.com/",
       },
       {
