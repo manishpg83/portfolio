@@ -55,7 +55,7 @@ export const sectionIntros = {
 export const stats = [
   { label: "Years of Experience", value: "14" },
   { label: "Projects Contributed To", value: "40+" },
-  { label: "Selected Live Projects", value: "12" },
+  { label: "Selected Live Projects", value: "13" },
   { label: "Platforms: Laravel, Django, Shopify, WordPress, Magento", value: "5" },
 ];
 
@@ -162,7 +162,7 @@ export const projectGroups = [
       },
       {
         name: "Ledtronix",
-        description: "Shopify storefront.",
+        description: "Shopify storefront for a retailer known for professional service from purchase to delivery, with low-cost shipping on every order.",
         tech: ["Shopify"],
         link: "https://ledtronix.co.za/",
       },
@@ -210,6 +210,12 @@ export const projectGroups = [
         description: "Figma-to-web implementation, Klaviyo email marketing integration and Stripe payment functionality.",
         tech: ["Shopify", "Klaviyo", "Stripe"],
         link: "https://wellrajuicer.com/",
+      },
+      {
+        name: "Swiss Caviar Lieri",
+        description: "Brand website with online ordering for a Swiss caviar cellular-therapy supplement.",
+        tech: ["Laravel", "Livewire", "Bootstrap", "jQuery"],
+        link: "https://swisscaviarlieri.com/",
       },
     ],
   },
